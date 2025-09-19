@@ -1,0 +1,249 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width,initial-scale=1" />
+  <title>Phase — Strategy. Design. Growth.</title>
+  <meta name="description" content="Phase — Strategy, Design and Growth for ambitious brands.">
+  <!-- Google Font -->
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;600;800&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="pat.css">
+</head>
+<body class="theme-light">
+  <!-- Cursor -->
+  <div id="cursor" aria-hidden="true"></div>
+
+  <!-- Preloader -->
+  <div id="preloader" aria-hidden="true">
+    <svg width="80" height="80" viewBox="0 0 100 100" class="loader">
+      <circle cx="50" cy="50" r="44" stroke="currentColor" stroke-width="8" fill="none" stroke-linecap="round"></circle>
+    </svg>
+  </div>
+
+  <header class="header">
+    <div class="container header-inner">
+      <!-- Logo -->
+      <a href="#home" class="logo" aria-label="Phase — home">
+        <!-- Animated SVG monogram -->
+        <svg viewBox="0 0 120 40" class="logo-svg" xmlns="http://www.w3.org/2000/svg" role="img" aria-hidden="false">
+          <defs>
+            <linearGradient id="g1" x1="0" x2="1">
+              <stop offset="0" stop-color="#7b61ff"/>
+              <stop offset="1" stop-color="#00d2ff"/>
+            </linearGradient>
+          </defs>
+          <rect x="0" y="0" width="120" height="40" fill="transparent"></rect>
+          <g transform="translate(6,6)">
+            <path class="logo-path" d="M2 28 L2 6 Q2 2 6 2 L28 2" fill="none" stroke="url(#g1)" stroke-width="4" stroke-linecap="round"></path>
+            <text x="36" y="26" font-family="Inter, sans-serif" font-size="18" font-weight="700" fill="url(#g1)">Phase</text>
+          </g>
+        </svg>
+      </a>
+
+      <!-- Nav -->
+      <nav class="nav" role="navigation" aria-label="Primary">
+        <button id="themeToggle" class="btn-icon" aria-label="Toggle theme">🌗</button>
+        <ul class="nav-list">
+          <li><a href="#services">Services</a></li>
+          <li><a href="#work">Work</a></li>
+          <li><a href="#about">About</a></li>
+          <li><a href="#contact" class="cta">Contact</a></li>
+        </ul>
+
+        <button id="menuToggle" class="hamburger" aria-label="Open menu" aria-expanded="false">
+          <span></span><span></span><span></span>
+        </button>
+      </nav>
+    </div>
+  </header>
+
+  <main>
+    <!-- Hero -->
+    <section id="home" class="hero">
+      <div class="container hero-grid">
+        <div class="hero-left">
+          <h1 class="hero-title">We transform ideas into measurable <span class="accent">phase-shifts</span>.</h1>
+          <p class="hero-sub">Strategy, design and engineering crafted to scale your brand and accelerate growth. Clarity, speed, and creative rigor at every step.</p>
+
+          <div class="hero-actions">
+            <a href="#contact" class="btn btn-primary">Start a project</a>
+            <button id="playCase" class="btn btn-outline">See case study</button>
+          </div>
+
+          <ul class="stats">
+            <li><strong>+120%</strong><span>Avg growth</span></li>
+            <li><strong>10+</strong><span>Industries</span></li>
+            <li><strong>8.9</strong><span>Client NPS</span></li>
+          </ul>
+        </div>
+
+        <div class="hero-right" aria-hidden="false">
+          <div class="device-mockup">
+            <div class="screen" id="livePreview">
+              <!-- dynamic content injected by JS (typing / animation) -->
+              <canvas id="glowCanvas" class="glow-canvas" aria-hidden="true"></canvas>
+              <div class="preview-content">
+                <h3>Phase. Product identity —</h3>
+                <p class="typewriter" data-phrases="Branding,Product Design,Digital Strategy,Motion">Branding</p>
+                <div class="chips">
+                  <span>Figma</span><span>React</span><span>Next.js</span>
+                </div>
+              </div>
+            </div>
+            <div class="shadow"></div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Services -->
+    <section id="services" class="section">
+      <div class="container">
+        <h2 class="section-title">What we do</h2>
+        <p class="section-lead">Integrated services building modern, scalable brand experiences.</p>
+
+        <ul class="services-grid" role="list">
+          <li class="service-card" data-animate>
+            <div class="service-icon">🧭</div>
+            <h3>Brand Strategy</h3>
+            <p>Positioning, narrative and product-market fit delivered with research and measurable outcomes.</p>
+            <a class="read-more" href="#about">Learn more →</a>
+          </li>
+
+          <li class="service-card" data-animate>
+            <div class="service-icon">🎨</div>
+            <h3>Design & Product</h3>
+            <p>Visual systems, UX flows and component libraries for fast iteration across platforms.</p>
+            <a class="read-more" href="#work">Portfolio →</a>
+          </li>
+
+          <li class="service-card" data-animate>
+            <div class="service-icon">⚙️</div>
+            <h3>Engineering</h3>
+            <p>Production-ready frontends, performance optimization and CI/CD for rapid, reliable launches.</p>
+            <a class="read-more" href="#contact">Start a build →</a>
+          </li>
+        </ul>
+      </div>
+    </section>
+
+    <!-- Work / Case Grid -->
+    <section id="work" class="section alt">
+      <div class="container">
+        <h2 class="section-title">Selected work</h2>
+        <div class="grid-case">
+          <article class="case-card" tabindex="0">
+            <div class="case-media" style="background-image:linear-gradient(135deg,#7b61ff44,#00d2ff44)"></div>
+            <div class="case-body">
+              <h3>Rise — Product refresh</h3>
+              <p>Replatformed & rebranded a fintech product, increasing activation by 42%.</p>
+              <a href="#contact" class="btn-link">Project details</a>
+            </div>
+          </article>
+
+          <article class="case-card" tabindex="0">
+            <div class="case-media" style="background-image:linear-gradient(135deg,#ff7ab644,#ffb86b44)"></div>
+            <div class="case-body">
+              <h3>Nimbus — Launch campaign</h3>
+              <p>Multi-channel launch and performance design for a climate-tech startup.</p>
+              <a href="#contact" class="btn-link">Project details</a>
+            </div>
+          </article>
+
+          <article class="case-card" tabindex="0">
+            <div class="case-media" style="background-image:linear-gradient(135deg,#7effc044,#3bd6ff44)"></div>
+            <div class="case-body">
+              <h3>Orbit — Brand system</h3>
+              <p>Comprehensive identity system and component library for a B2B SaaS company.</p>
+              <a href="#contact" class="btn-link">Project details</a>
+            </div>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- About -->
+    <section id="about" class="section">
+      <div class="container about-grid">
+        <div>
+          <h2 class="section-title">About Phase</h2>
+          <p>We are a distributed studio merging design, product and engineering. Our clients value strategic clarity and fast, measurable outcomes — we call those moments phase-shifts.</p>
+          <ul class="values">
+            <li><strong>Clarity:</strong> Focused objectives & measurable KPIs.</li>
+            <li><strong>Velocity:</strong> Fast iterations with production quality.</li>
+            <li><strong>Craft:</strong> Design systems & developer-first components.</li>
+          </ul>
+        </div>
+
+        <div class="team-card" aria-hidden="false">
+          <h3>Leadership</h3>
+          <div class="leader">
+            <img src="data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' width='160' height='160'><rect width='100%' height='100%' fill='%237b61ff'/></svg>" alt="" aria-hidden="true" />
+            <p><strong>Ada Rivers</strong><span>Founder & Design Lead</span></p>
+          </div>
+          <div class="leader">
+            <img src="data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' width='160' height='160'><rect width='100%' height='100%' fill='%2300d2ff'/></svg>" alt="" aria-hidden="true" />
+            <p><strong>Samir Cole</strong><span>Engineering Director</span></p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Contact -->
+    <section id="contact" class="section cta-section">
+      <div class="container">
+        <div class="contact-wrap">
+          <div>
+            <h2>Start your phase shift</h2>
+            <p>Tell us about your project — we’ll reply within 2 business days.</p>
+            <dl class="contact-meta">
+              <dt>Email</dt><dd>hello@phase.agency</dd>
+              <dt>Location</dt><dd>Remote — distributed</dd>
+            </dl>
+          </div>
+
+          <form id="contactForm" class="contact-form" novalidate>
+            <label>
+              <span>Name</span>
+              <input type="text" name="name" required minlength="2" />
+              <small class="error" aria-live="polite"></small>
+            </label>
+
+            <label>
+              <span>Email</span>
+              <input type="email" name="email" required />
+              <small class="error" aria-live="polite"></small>
+            </label>
+
+            <label>
+              <span>Message</span>
+              <input type="text" name="brief" required minlength="10" />
+              <small class="error" aria-live="polite"></small>
+            </label>
+
+            <div class="form-actions">
+              <button type="submit" class="btn btn-primary">Send</button>
+              <button type="reset" class="btn btn-outline">Reset</button>
+            </div>
+
+            <p class="form-note">By submitting you agree to our <a href="#privacy">privacy terms</a>.</p>
+          </form>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="footer">
+    <div class="container footer-inner">
+      <p>© <span id="year"></span> Phase. Crafted with care.</p>
+      <nav>
+        <a href="#home">Home</a>
+        <a href="#services">Services</a>
+        <a href="#contact">Contact</a>
+      </nav>
+    </div>
+  </footer>
+
+  <script src="pat.js" defer></script>
+</body>
+</html> 
